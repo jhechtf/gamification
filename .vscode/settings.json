@@ -1,0 +1,11 @@
+{
+  "svelte.enable-ts-plugin": true,
+  "lnf.aliases": {
+    "$/": "${workspaceRoot}/",
+    "$components/": "${workspaceRoot}/src/lib/components/",
+    "$lib/": "${workspaceRoot}/src/lib/"
+  },
+  "editor.codeActionsOnSave": {
+    "source.organizeImports.biome": "explicit" 
+  }
+}
